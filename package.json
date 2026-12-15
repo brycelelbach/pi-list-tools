@@ -19,11 +19,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/robobryce/pi-list-tools.git"
+    "url": "git+https://github.com/brycelelbach/pi-list-tools.git"
   },
-  "homepage": "https://github.com/robobryce/pi-list-tools#readme",
+  "homepage": "https://github.com/brycelelbach/pi-list-tools#readme",
   "bugs": {
-    "url": "https://github.com/robobryce/pi-list-tools/issues"
+    "url": "https://github.com/brycelelbach/pi-list-tools/issues"
   },
   "keywords": [
     "pi-package",

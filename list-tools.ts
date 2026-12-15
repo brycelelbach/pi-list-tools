@@ -47,7 +47,7 @@ type Mode = "table" | "verbose" | "json";
 
 /**
  * Human-friendly extension/package label from sourceInfo.source.
- *   "git:github.com/robobryce/pi-patty-bg-tasks" -> "pi-patty-bg-tasks (git)"
+ *   "git:github.com/brycelelbach/pi-bash-background" -> "pi-bash-background (git)"
  *   "npm:pi-schedule-prompt@1.2.0"               -> "pi-schedule-prompt (npm)"
  *   "builtin" -> "(built-in)"   "sdk" -> "(sdk)"
  */
